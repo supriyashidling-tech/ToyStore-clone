@@ -5,9 +5,9 @@ function  HeroSection(){
     return (
         <section style={styles.hero}>
             <div style={styles.overlay}> 
-                <h1 style={styles.heading}>Welcome to Fake Store</h1>
-                <p style={styles.para}>Shop the Products</p>
-                <Link to="/products" style={styles.button}>Shop Now</Link>
+                <h1 style={styles.heading}>Welcome to Toy Store</h1>
+                <p style={styles.para}>Discover Amazing Toys for Every Age</p>
+                <Link to="/products" style={styles.button}>Browse Toys</Link>
             </div>
         </section>
 
@@ -17,7 +17,7 @@ function  HeroSection(){
 
 const styles = {
     hero: {
-        backgroundImage: "url('https://img.magnific.com/free-photo/shop-clothing-clothes-shop-hanger-modern-shop-boutique_1150-8886.jpg?semt=ais_hybrid&w=740&q=80')",
+        backgroundImage: "url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzY2JkFcPK_Evz-MSwQyJdhbigVqXeuGaDbCqNZ02ihw&s=10')",
         width: "100%",
         height: "85vh",
         backgroundRepeat: "no-repeat",

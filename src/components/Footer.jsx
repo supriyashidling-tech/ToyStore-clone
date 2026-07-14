@@ -3,7 +3,7 @@ import React from 'react'
 function Footer(){
     return(
         <footer style={styles.footer}>
-            <p>2026 Fakestore. All rights reserved.</p>
+            <p>🧸 2026 Toy Store. All rights reserved. | Making childhood fun!</p>
         </footer>
     )
 }
